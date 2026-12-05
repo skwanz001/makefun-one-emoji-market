@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "One Emoji for the Market Today" (u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7) — one emoji for the market today, one emoji only, no words; the funniest, sharpest pick wins. Entry: main.py writes exactly 🪦 (headstone) to /output/entry.txt, grounded in the real market on 5 Dec 2026 (BTC flash crash to lowest since Jan 2024, ~-16% in 24h, ~$4B liquidations).
